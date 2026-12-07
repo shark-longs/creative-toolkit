@@ -1,0 +1,16 @@
+# Build output and local state
+**/dist/
+**/bin/
+**/obj/
+**/node_modules/
+**/.next/
+**/.vinext/
+**/.wrangler/
+**/.sites-runtime/
+**/.dev.vars
+**/.env*
+!**/.dev.vars.example
+*.tsbuildinfo
+*.log
+*.tmp
+.DS_Store
